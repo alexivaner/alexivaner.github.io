@@ -40,12 +40,16 @@
       "id": "ourfinance",
       "name": "OurFinance",
       "status": "Independent product",
-      "headline": "Make every transaction add up.",
-      "description": "A personal finance workspace with a double-entry ledger, cash forecasts, and a Telegram assistant.",
+      "headline": "Talk to your finances in Telegram.",
+      "description": "Tell the assistant what you paid, send an invoice photo, or ask where your money went. OurFinance asks for missing details and keeps the dashboard up to date.",
       "story": [
         {
           "title": "What I built",
           "text": "The dashboard and Telegram assistant use the same ledger rules."
+        },
+        {
+          "title": "From chat to ledger",
+          "text": "Review and confirm invoice drafts before they reach the ledger. Ask for balances, spending reports, or a cash forecast in the same chat."
         },
         {
           "title": "The engineering",

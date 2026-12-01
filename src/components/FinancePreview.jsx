@@ -1,41 +1,64 @@
-import React, { useState } from 'react';
-import { Localized, useI18n } from '../i18n/I18n.jsx';
+import React, { useId, useState } from 'react';
+import { Localized } from '../i18n/I18n.jsx';
+import '../../styles/ourtrip-conversation.css';
 
-const examples = {
-  purchase: {
-    account: 'Groceries',
-    credit: 'Credit card',
-    amount: 48,
-    spending: 48,
-    note: 'A purchase adds to spending and increases the card balance.'
+const scenarios = {
+  chat: {
+    label: 'Log by chat',
+    turns: [
+      'Lunch was NT$180.',
+      'Which account did you pay with?',
+      'My credit card.',
+      'Recorded NT$180 for lunch. Dining expenses and your card balance have been updated.'
+    ]
   },
-  payment: {
-    account: 'Credit card',
-    credit: 'Checking',
-    amount: 48,
-    spending: 0,
-    note: 'A card payment clears the balance without counting the purchase twice.'
+  receipt: {
+    label: 'Read an invoice',
+    turns: [
+      'I paid this invoice yesterday.',
+      'I read NT$680 from the invoice. Which account did you pay with?',
+      'My checking account.',
+      'Review the draft: NT$680 from checking, paid yesterday.',
+      'Confirm.',
+      'Saved the expense to your ledger.'
+    ]
+  },
+  report: {
+    label: 'Ask for a report',
+    turns: [
+      'How much did I spend this month?',
+      'You spent NT$12,480 this month. Dining accounts for NT$3,200.'
+    ]
   }
 };
 
 export default function FinancePreview() {
-  const [kind, setKind] = useState('purchase');
-  const entry = examples[kind];
-  const { locale } = useI18n();
-  const usd = new Intl.NumberFormat(locale, { style: 'currency', currency: 'USD', currencyDisplay: 'code' });
-  return <Localized><div className="finance-preview">
-    <p className="finance-label">Interactive preview · Fictional data</p>
-    <div className="finance-switch">
-      <button type="button" aria-pressed={kind === 'purchase'} onClick={() => setKind('purchase')}>Card purchase</button>
-      <button type="button" aria-pressed={kind === 'payment'} onClick={() => setKind('payment')}>Card payment</button>
+  const threadId = useId();
+  const [scenario, setScenario] = useState('chat');
+  const [shown, setShown] = useState(2);
+  const { turns } = scenarios[scenario];
+  const complete = shown >= turns.length;
+
+  return <Localized><figure className="finance-preview conversation-figure">
+    <div className="conversation-toolbar">
+      <div className="conversation-scenarios" role="group" aria-label="Conversation examples">
+        {Object.entries(scenarios).map(([id, { label }]) => (
+          <button type="button" key={id} aria-pressed={scenario === id} aria-controls={threadId}
+            onClick={() => { setScenario(id); setShown(2); }}>{label}</button>
+        ))}
+      </div>
     </div>
-    <div aria-live="polite" aria-atomic="true">
-      <div className="finance-spending"><span>Spending added</span><strong>{usd.format(entry.spending)}</strong></div>
-      <dl className="finance-journal">
-        <div><dt>Debit</dt><dd><span>{entry.account}</span><strong>{usd.format(entry.amount)}</strong></dd></div>
-        <div><dt>Credit</dt><dd><span>{entry.credit}</span><strong>{usd.format(entry.amount)}</strong></dd></div>
-      </dl>
-      <p className="finance-note">{entry.note}</p>
-    </div>
-  </div></Localized>;
+    <ol id={threadId} className="conversation-thread" role="list" aria-live="polite">
+      {turns.slice(0, shown).map((message, index) => (
+        <li key={message} className={index % 2 ? 'conversation-reply' : 'conversation-request'}>
+          <strong>{index % 2 ? 'OurFinance' : 'You'}</strong>
+          {scenario === 'receipt' && index === 0 && <span className="finance-attachment">Sample invoice photo</span>}
+          <p>{message}</p>
+        </li>
+      ))}
+    </ol>
+    {turns.length > 2 && <button type="button" className="conversation-play finance-continue" aria-controls={threadId}
+      onClick={() => setShown(complete ? 2 : shown + 2)}>{complete ? 'Replay chat' : 'Continue chat'}</button>}
+    <figcaption>Simulated Telegram chat with fictional amounts.</figcaption>
+  </figure></Localized>;
 }

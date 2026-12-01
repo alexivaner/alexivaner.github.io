@@ -72,9 +72,13 @@ try {
   await page.keyboard.press('Escape');
   await page.waitForFunction(() => !document.querySelector('dialog[open]'));
   assert(await page.$eval(summary, el => el === document.activeElement), 'Dialog did not restore focus');
-  await page.focus('#ourfinance .finance-switch button:nth-child(2)');
+  await page.focus('#ourfinance .finance-continue');
   await page.keyboard.press('Enter');
-  assert.match(await page.$eval('#ourfinance .finance-spending strong', el => el.textContent), /0\.00$/);
+  assert.match(await page.$eval('#ourfinance .conversation-thread', el => el.textContent), /Recorded NT\$180/);
+  await page.click('#ourfinance .conversation-scenarios button:nth-child(2)');
+  await page.click('#ourfinance .finance-continue');
+  await page.click('#ourfinance .finance-continue');
+  assert.match(await page.$eval('#ourfinance .conversation-thread', el => el.textContent), /Saved the expense/);
   await page.click('#ourfinance .project-story > summary');
   await page.waitForFunction(() => document.querySelector('dialog').open && document.querySelector('#project-dialog-title').textContent === 'OurFinance');
   assert.equal(await page.$eval('dialog', el => el.scrollTop), 0, 'Project did not open at the top');

@@ -116,6 +116,7 @@
 }
 
 .conversation-toolbar button,
+.finance-continue,
 .conversation-static-invoice summary {
   min-block-size: 44px;
   padding-inline: var(--space-sm);
@@ -130,8 +131,10 @@
 
 .conversation-toolbar button:hover { border-color: var(--color-rule-2); }
 .conversation-toolbar button[aria-pressed='true'],
-.conversation-toolbar .conversation-play { background: var(--color-accent-soft); }
+.conversation-toolbar .conversation-play,
+.finance-continue { background: var(--color-accent-soft); }
 .conversation-toolbar button:focus-visible,
+.finance-continue:focus-visible,
 .conversation-static-invoice summary:focus-visible {
   outline: 2px solid var(--color-focus);
   outline-offset: 2px;
