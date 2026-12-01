@@ -687,6 +687,13 @@
     "Accounts, cards, and debt": "계좌, 카드, 부채",
     "Track balances, reconcile card statements, and split repayments across multiple debts.": "잔액을 추적하고 카드 명세서를 대조하며 여러 부채에 상환액을 나눌 수 있습니다.",
     "Receipt review": "영수증 검토",
-    "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments.": "청구서 사진과 Gmail 영수증을 검토한 뒤 확인하거나 기존 결제와 연결합니다."
+    "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments.": "청구서 사진과 Gmail 영수증을 검토한 뒤 확인하거나 기존 결제와 연결합니다.",
+    "Card spending, bills, and receipts were spread across accounts, email, and chat. I wanted to record a payment as easily as sending a message and still know what I could afford after upcoming bills.": "카드 지출, 청구서, 영수증이 여러 계좌와 이메일, 채팅에 흩어져 있었습니다. 메시지를 보내듯 쉽게 결제를 기록하고 예정된 청구서를 낸 뒤 쓸 수 있는 금액을 알고 싶었습니다.",
+    "I built a Telegram assistant and a web dashboard for one shared ledger. The assistant records expenses, reads invoice photos for review, and answers questions about spending, balances, and cash forecasts.": "하나의 원장을 공유하는 Telegram 도우미와 웹 대시보드를 만들었습니다. 도우미는 지출을 기록하고, 검토할 청구서 사진을 읽으며, 지출과 잔액, 현금 흐름 예측에 관한 질문에 답합니다.",
+    "A double-entry journal balances each currency separately. The dashboard and bot apply the same validation, so paying a credit card bill reduces the balance without counting the original purchase twice.": "복식부기 원장은 통화별로 균형을 유지합니다. 대시보드와 봇은 동일한 검증 규칙을 적용하므로 카드 대금을 갚으면 잔액은 줄고 기존 구매는 중복 집계되지 않습니다.",
+    "Fast capture still needs accurate records. The assistant asks which account to use when it is missing, and invoice drafts require confirmation. Forecasts depend on the balances and upcoming bills you enter.": "빠르게 기록하더라도 정확한 정보가 필요합니다. 도우미는 계좌가 빠지면 확인하고 청구서 초안은 승인을 받습니다. 예측은 입력한 잔액과 예정된 청구서를 바탕으로 합니다.",
+    "I built a shared dashboard for bookings, expenses, and reimbursements. Travelers can send a message or invoice photo in Telegram and check the same trip balances on the web.": "예약, 지출, 정산을 위한 공유 대시보드를 만들었습니다. 여행자는 Telegram으로 메시지나 청구서 사진을 보내고 웹에서 같은 여행 잔액을 확인할 수 있습니다.",
+    "The dashboard and bot share a Firestore ledger. Gemini reads trip records or proposes a change for review. Ledger rules validate the change and calculate balances from recorded exchange rates and splits.": "대시보드와 봇은 Firestore 원장을 공유합니다. Gemini는 여행 기록을 조회하거나 검토할 변경을 제안합니다. 원장 규칙이 변경을 검증하고 기록된 환율과 분담액으로 잔액을 계산합니다.",
+    "A short message can leave out who paid or whether money changed hands later. The bot asks a follow-up or shows a draft for review. Estimated costs stay separate from confirmed bookings and payments.": "짧은 메시지에는 누가 결제했는지, 나중에 송금했는지가 빠질 수 있습니다. 봇은 추가로 질문하거나 검토할 초안을 보여줍니다. 예상 비용은 확정된 예약과 결제와 구분합니다."
   }
 }

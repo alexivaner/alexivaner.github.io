@@ -687,6 +687,13 @@
     "Accounts, cards, and debt": "帳戶、信用卡與債務",
     "Track balances, reconcile card statements, and split repayments across multiple debts.": "追蹤餘額、核對信用卡帳單，並將還款分配到多筆債務。",
     "Receipt review": "收據審核",
-    "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments.": "審核發票照片與 Gmail 收據，再確認入帳或配對既有付款。"
+    "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments.": "審核發票照片與 Gmail 收據，再確認入帳或配對既有付款。",
+    "Card spending, bills, and receipts were spread across accounts, email, and chat. I wanted to record a payment as easily as sending a message and still know what I could afford after upcoming bills.": "刷卡消費、帳單和收據散落在不同帳戶、電子郵件和聊天中。我希望記錄付款就像傳訊息一樣簡單，也能知道付完近期帳單後還有多少可用資金。",
+    "I built a Telegram assistant and a web dashboard for one shared ledger. The assistant records expenses, reads invoice photos for review, and answers questions about spending, balances, and cash forecasts.": "我打造了共用同一本帳本的 Telegram 助理與網頁儀表板。助理能記錄支出、讀取發票照片供核對，並回答支出、餘額與現金流預測的問題。",
+    "A double-entry journal balances each currency separately. The dashboard and bot apply the same validation, so paying a credit card bill reduces the balance without counting the original purchase twice.": "複式分錄會按幣別分別保持平衡。儀表板與機器人共用驗證規則，因此繳信用卡帳單會減少應付餘額，原本的消費也不會重複入帳。",
+    "Fast capture still needs accurate records. The assistant asks which account to use when it is missing, and invoice drafts require confirmation. Forecasts depend on the balances and upcoming bills you enter.": "快速記帳仍需要準確資料。助理會追問缺少的付款帳戶，發票草稿也需要確認。預測取決於你輸入的餘額與未來帳單。",
+    "I built a shared dashboard for bookings, expenses, and reimbursements. Travelers can send a message or invoice photo in Telegram and check the same trip balances on the web.": "我打造了可管理預訂、支出與代墊還款的共用儀表板。旅伴可以在 Telegram 傳訊息或發票照片，並在網頁查看同一份旅費餘額。",
+    "The dashboard and bot share a Firestore ledger. Gemini reads trip records or proposes a change for review. Ledger rules validate the change and calculate balances from recorded exchange rates and splits.": "儀表板與機器人共用 Firestore 帳本。Gemini 可讀取旅行紀錄或提出供審核的變更；帳本規則驗證變更，並根據已記錄的匯率與分攤方式計算餘額。",
+    "A short message can leave out who paid or whether money changed hands later. The bot asks a follow-up or shows a draft for review. Estimated costs stay separate from confirmed bookings and payments.": "簡短訊息可能沒說誰付款，或之後是否有轉帳。機器人會追問或顯示草稿供確認，預估費用也會與已確認的預訂及付款分開。"
   }
 }

@@ -687,6 +687,13 @@
     "Accounts, cards, and debt": "口座・カード・借入",
     "Track balances, reconcile card statements, and split repayments across multiple debts.": "残高を追跡し、カード明細を照合し、返済額を複数の借入に配分できます。",
     "Receipt review": "領収書の確認",
-    "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments.": "請求書の写真やGmailの領収書を確認し、取引として確定するか既存の支払いと照合できます。"
+    "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments.": "請求書の写真やGmailの領収書を確認し、取引として確定するか既存の支払いと照合できます。",
+    "Card spending, bills, and receipts were spread across accounts, email, and chat. I wanted to record a payment as easily as sending a message and still know what I could afford after upcoming bills.": "カード利用、請求書、領収書は口座やメール、チャットに分散していました。メッセージを送る感覚で支払いを記録し、今後の請求を払った後に使える金額も把握したいと考えました。",
+    "I built a Telegram assistant and a web dashboard for one shared ledger. The assistant records expenses, reads invoice photos for review, and answers questions about spending, balances, and cash forecasts.": "共通の台帳を使うTelegramアシスタントとウェブダッシュボードを作りました。支出の記録、確認用の請求書写真の読み取り、支出や残高、資金繰り予測に関する質問に対応します。",
+    "A double-entry journal balances each currency separately. The dashboard and bot apply the same validation, so paying a credit card bill reduces the balance without counting the original purchase twice.": "複式簿記の仕訳は通貨ごとに収支を一致させます。ダッシュボードとボットが同じ検証ルールを使うため、カード代金を払っても元の購入が二重計上されません。",
+    "Fast capture still needs accurate records. The assistant asks which account to use when it is missing, and invoice drafts require confirmation. Forecasts depend on the balances and upcoming bills you enter.": "素早い記録にも正確な情報が必要です。口座が抜けていれば聞き返し、請求書の下書きは確認を求めます。予測は入力した残高と今後の請求に基づきます。",
+    "I built a shared dashboard for bookings, expenses, and reimbursements. Travelers can send a message or invoice photo in Telegram and check the same trip balances on the web.": "予約、支出、立替精算をまとめる共有ダッシュボードを作りました。旅行者はTelegramでメッセージや請求書写真を送り、ウェブで同じ旅行の残高を確認できます。",
+    "The dashboard and bot share a Firestore ledger. Gemini reads trip records or proposes a change for review. Ledger rules validate the change and calculate balances from recorded exchange rates and splits.": "ダッシュボードとボットはFirestoreの台帳を共有します。Geminiは旅の記録を参照し、確認用の変更案を出します。台帳のルールが変更を検証し、記録した為替レートと負担割合から残高を計算します。",
+    "A short message can leave out who paid or whether money changed hands later. The bot asks a follow-up or shows a draft for review. Estimated costs stay separate from confirmed bookings and payments.": "短いメッセージでは、誰が支払ったか、後から送金したかが分からないことがあります。ボットは追加で質問するか、確認用の下書きを表示します。見積もりは確定した予約や支払いと分けて扱います。"
   }
 }

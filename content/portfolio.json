@@ -44,16 +44,20 @@
       "description": "Tell the assistant what you paid, send an invoice photo, or ask where your money went. OurFinance asks for missing details and keeps the dashboard up to date.",
       "story": [
         {
-          "title": "What I built",
-          "text": "The dashboard and Telegram assistant use the same ledger rules."
+          "title": "The problem",
+          "text": "Card spending, bills, and receipts were spread across accounts, email, and chat. I wanted to record a payment as easily as sending a message and still know what I could afford after upcoming bills."
         },
         {
-          "title": "From chat to ledger",
-          "text": "Review and confirm invoice drafts before they reach the ledger. Ask for balances, spending reports, or a cash forecast in the same chat."
+          "title": "What I built",
+          "text": "I built a Telegram assistant and a web dashboard for one shared ledger. The assistant records expenses, reads invoice photos for review, and answers questions about spending, balances, and cash forecasts."
         },
         {
           "title": "The engineering",
-          "text": "Transfers and card payments move balances without adding to spending."
+          "text": "A double-entry journal balances each currency separately. The dashboard and bot apply the same validation, so paying a credit card bill reduces the balance without counting the original purchase twice."
+        },
+        {
+          "title": "The tradeoff",
+          "text": "Fast capture still needs accurate records. The assistant asks which account to use when it is missing, and invoice drafts require confirmation. Forecasts depend on the balances and upcoming bills you enter."
         }
       ],
       "features": [
@@ -89,15 +93,15 @@
         },
         {
           "title": "What I built",
-          "text": "I built a shared dashboard for expenses, bookings, and reimbursements, with Telegram capture and Gmail receipt review. The dashboard and bot use the same ledger, and Google Sheets can publish a copy for reporting."
-        },
-        {
-          "title": "Telegram and Gemini",
-          "text": "I connected Gemini to the Telegram bot so travelers can ask about expenses, payments, bookings, and balances without memorizing commands. The bot can ask a follow-up when a message is ambiguous. It labels general travel tips separately so the conversation stays clear about which answers come from trip records."
+          "text": "I built a shared dashboard for bookings, expenses, and reimbursements. Travelers can send a message or invoice photo in Telegram and check the same trip balances on the web."
         },
         {
           "title": "The engineering",
-          "text": "Cloud Run hosts the app, with Firestore as the ledger. Direct requests use rules. For more flexible requests, Gemini calls tools that read the ledger or propose changes for review. Ledger rules validate those changes and calculate balances from recorded exchange rates and splits."
+          "text": "The dashboard and bot share a Firestore ledger. Gemini reads trip records or proposes a change for review. Ledger rules validate the change and calculate balances from recorded exchange rates and splits."
+        },
+        {
+          "title": "The tradeoff",
+          "text": "A short message can leave out who paid or whether money changed hands later. The bot asks a follow-up or shows a draft for review. Estimated costs stay separate from confirmed bookings and payments."
         }
       ]
     }
