@@ -1,3 +1,4 @@
+import FinanceFeatures from './FinanceFeatures.jsx';
 import OurTripConversation from './OurTripConversation.jsx';
 import FinancePreview from './FinancePreview.jsx';
 import Icon from './Icon.jsx';
@@ -29,7 +30,7 @@ export default function ProjectViewer({ project, onClose, onOpenRelated, onOpenP
       {project.id === 'ourtrip' && <OurTripConversation />}
       {video && <div className="case-video"><div className="video-frame"><iframe src={`https://www.youtube-nocookie.com/embed/${video.id}?rel=0`} title={video.title} loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen/></div><a className="text-link" href={video.href} target="_blank" rel="noopener noreferrer">Watch on YouTube</a></div>}
       {project.image && !video && <figure className="viewer-image"><img src={`/${project.image.replace(/^\//, '')}`} width={project.imageWidth || 1440} height={project.imageHeight || 900} alt={project.imageAlt} /><figcaption>{project.caption || 'Independent prototype. Working local build.'}</figcaption></figure>}
-      {project.id === 'ourfinance' && <FinancePreview />}
+      {project.id === 'ourfinance' && <><FinancePreview /><FinanceFeatures features={project.features} headingLevel={3} /></>}
       {project.pipeline && <details className="workflow-details"><summary>Technical workflow</summary><ol className="project-pipeline" aria-label="Project workflow">{project.pipeline.map(step => <li key={step}>{step}</li>)}</ol></details>}
       {project.comparison && <ImageComparison />}
       {project.mediaType && <ResearchMedia type={project.mediaType} />}

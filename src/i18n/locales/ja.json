@@ -680,6 +680,13 @@
     "You": "あなた",
     "Sample invoice photo": "請求書写真の例",
     "Continue chat": "会話を続ける",
-    "Simulated Telegram chat with fictional amounts.": "架空の金額を使ったTelegramの会話例です。"
+    "Simulated Telegram chat with fictional amounts.": "架空の金額を使ったTelegramの会話例です。",
+    "Inside the dashboard": "ダッシュボードの機能",
+    "Cash flow and forecasts": "キャッシュフローと予測",
+    "See what comes in, what goes out, and how upcoming bills could affect your cash balance.": "入出金と、今後の請求が現金残高に与える影響を確認できます。",
+    "Accounts, cards, and debt": "口座・カード・借入",
+    "Track balances, reconcile card statements, and split repayments across multiple debts.": "残高を追跡し、カード明細を照合し、返済額を複数の借入に配分できます。",
+    "Receipt review": "領収書の確認",
+    "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments.": "請求書の写真やGmailの領収書を確認し、取引として確定するか既存の支払いと照合できます。"
   }
 }

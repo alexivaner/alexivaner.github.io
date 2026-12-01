@@ -490,7 +490,17 @@ svg.glyph { filter: none; }
 .system-story .system-summary { color: var(--color-muted); margin-top: var(--space-md); max-width: 65ch; font-size: var(--text-md); line-height: 1.6; }
 
 /* OurFinance shares the Telegram transcript styles with OurTrip. */
-.finance-project { margin-bottom: var(--space-xl); }
+.featured-project + .featured-project { margin-top: var(--space-xl); }
 .finance-preview { min-width: 0; padding: var(--space-lg); background: var(--color-paper); border-radius: var(--radius-card); }
 .finance-attachment { display: block; font-size: var(--text-xs); margin-block-end: var(--space-xs); }
 .finance-continue { margin-block-start: var(--space-md); }
+
+.finance-features { grid-column: 1 / -1; margin-block-start: var(--space-xl); }
+.finance-features dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); margin-block: var(--space-md) 0; }
+.finance-features dl > div { border-block-start: 1px solid var(--color-rule); padding-block-start: var(--space-sm); }
+.finance-features dt { font-weight: 600; }
+.finance-features dd { margin: var(--space-xs) 0 0; color: var(--color-muted); }
+@media (max-width: 767px) {
+  .finance-features { margin-block-start: 0; }
+  .finance-features dl { grid-template-columns: minmax(0, 1fr); }
+}

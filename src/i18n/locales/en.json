@@ -680,6 +680,13 @@
     "You": "You",
     "Sample invoice photo": "Sample invoice photo",
     "Continue chat": "Continue chat",
-    "Simulated Telegram chat with fictional amounts.": "Simulated Telegram chat with fictional amounts."
+    "Simulated Telegram chat with fictional amounts.": "Simulated Telegram chat with fictional amounts.",
+    "Inside the dashboard": "Inside the dashboard",
+    "Cash flow and forecasts": "Cash flow and forecasts",
+    "See what comes in, what goes out, and how upcoming bills could affect your cash balance.": "See what comes in, what goes out, and how upcoming bills could affect your cash balance.",
+    "Accounts, cards, and debt": "Accounts, cards, and debt",
+    "Track balances, reconcile card statements, and split repayments across multiple debts.": "Track balances, reconcile card statements, and split repayments across multiple debts.",
+    "Receipt review": "Receipt review",
+    "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments.": "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments."
   }
 }

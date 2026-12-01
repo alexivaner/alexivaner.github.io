@@ -680,6 +680,13 @@
     "You": "Anda",
     "Sample invoice photo": "Contoh foto tagihan",
     "Continue chat": "Lanjutkan percakapan",
-    "Simulated Telegram chat with fictional amounts.": "Simulasi percakapan Telegram dengan nominal fiktif."
+    "Simulated Telegram chat with fictional amounts.": "Simulasi percakapan Telegram dengan nominal fiktif.",
+    "Inside the dashboard": "Di dalam dasbor",
+    "Cash flow and forecasts": "Arus kas dan proyeksi",
+    "See what comes in, what goes out, and how upcoming bills could affect your cash balance.": "Lihat pemasukan, pengeluaran, dan dampak tagihan mendatang pada saldo kas.",
+    "Accounts, cards, and debt": "Rekening, kartu, dan utang",
+    "Track balances, reconcile card statements, and split repayments across multiple debts.": "Pantau saldo, cocokkan tagihan kartu, dan bagi pembayaran ke beberapa utang.",
+    "Receipt review": "Tinjau bukti pembayaran",
+    "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments.": "Tinjau foto tagihan dan bukti pembayaran dari Gmail, lalu konfirmasi atau cocokkan dengan pembayaran yang sudah tercatat."
   }
 }

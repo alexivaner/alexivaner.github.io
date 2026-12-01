@@ -55,6 +55,20 @@
           "title": "The engineering",
           "text": "Transfers and card payments move balances without adding to spending."
         }
+      ],
+      "features": [
+        {
+          "title": "Cash flow and forecasts",
+          "text": "See what comes in, what goes out, and how upcoming bills could affect your cash balance."
+        },
+        {
+          "title": "Accounts, cards, and debt",
+          "text": "Track balances, reconcile card statements, and split repayments across multiple debts."
+        },
+        {
+          "title": "Receipt review",
+          "text": "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments."
+        }
       ]
     },
     {

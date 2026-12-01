@@ -1,3 +1,4 @@
+import FinanceFeatures from './components/FinanceFeatures.jsx';
 import Icon from './components/Icon.jsx';
 import React, { useEffect, useRef, useState } from 'react';
 import data from '../content/portfolio.json';
@@ -67,18 +68,22 @@ function SelectedWork({ onOpen, onPreload, pending }) {
         <p>{ourfinance.description}</p>
       </div>
       <FinancePreview />
+      <FinanceFeatures features={ourfinance.features} />
       <ProjectStory {...storyProps(ourfinance)} />
     </article>
     <article className="featured-project readmory-project" aria-labelledby="readmory-heading"><div className="project-copy"><h3 id="readmory-heading">Readmory</h3><p className="project-headline">{readmory.headline}</p><p>{readmory.description}</p><a className="text-link" href={readmory.href} {...external}>{readmory.link}</a></div><ProductCapture {...storyProps(readmory)} /><ProjectStory {...storyProps(readmory)} /></article>
-    <div className="secondary-projects">{otherProjects.map(project => (
-      <article key={project.id} id={project.id} className={`secondary-product ${project.id}-project`} aria-labelledby={`${project.id}-heading`}>
+    {otherProjects.map(project => (
+      <article key={project.id} id={project.id} className={`featured-project ${project.id}-project`} aria-labelledby={`${project.id}-heading`}>
+        <div className="project-copy">
+          <h3 id={`${project.id}-heading`}>{project.name}</h3>
+          <p className="project-headline">{project.headline}</p>
+          <p>{project.description}</p>
+        </div>
         <ProductCapture {...storyProps(project)} />
-        <h3 id={`${project.id}-heading`}>{project.name}</h3>
-        <p>{project.description}</p>
         <ProjectStory {...storyProps(project)} />
       </article>
     ))}
-    <aside className="earlier-projects" aria-labelledby="independent-heading"><h3 id="independent-heading">Built from<br />curiosity.</h3><p>Reading, exploring, and community needs become independent software projects.</p><a className="text-link" href="#applied">Explore research & applied AI</a><a className="text-link" href="#websites">Explore website work</a></aside></div>
+
   </div></section></Localized>;
 }
 

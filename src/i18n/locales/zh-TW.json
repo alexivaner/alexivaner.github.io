@@ -680,6 +680,13 @@
     "You": "你",
     "Sample invoice photo": "發票照片範例",
     "Continue chat": "繼續對話",
-    "Simulated Telegram chat with fictional amounts.": "使用虛構金額的 Telegram 模擬對話。"
+    "Simulated Telegram chat with fictional amounts.": "使用虛構金額的 Telegram 模擬對話。",
+    "Inside the dashboard": "儀表板功能",
+    "Cash flow and forecasts": "現金流與預測",
+    "See what comes in, what goes out, and how upcoming bills could affect your cash balance.": "查看收入、支出，以及即將到期的帳單會如何影響現金餘額。",
+    "Accounts, cards, and debt": "帳戶、信用卡與債務",
+    "Track balances, reconcile card statements, and split repayments across multiple debts.": "追蹤餘額、核對信用卡帳單，並將還款分配到多筆債務。",
+    "Receipt review": "收據審核",
+    "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments.": "審核發票照片與 Gmail 收據，再確認入帳或配對既有付款。"
   }
 }

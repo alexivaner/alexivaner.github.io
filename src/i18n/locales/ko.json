@@ -680,6 +680,13 @@
     "You": "나",
     "Sample invoice photo": "청구서 사진 예시",
     "Continue chat": "대화 계속",
-    "Simulated Telegram chat with fictional amounts.": "가상 금액을 사용한 Telegram 대화 예시입니다."
+    "Simulated Telegram chat with fictional amounts.": "가상 금액을 사용한 Telegram 대화 예시입니다.",
+    "Inside the dashboard": "대시보드 기능",
+    "Cash flow and forecasts": "현금 흐름과 예측",
+    "See what comes in, what goes out, and how upcoming bills could affect your cash balance.": "수입과 지출을 확인하고 예정된 청구서가 현금 잔액에 미칠 영향을 살펴보세요.",
+    "Accounts, cards, and debt": "계좌, 카드, 부채",
+    "Track balances, reconcile card statements, and split repayments across multiple debts.": "잔액을 추적하고 카드 명세서를 대조하며 여러 부채에 상환액을 나눌 수 있습니다.",
+    "Receipt review": "영수증 검토",
+    "Review invoice photos and receipts from Gmail, then confirm or match them to existing payments.": "청구서 사진과 Gmail 영수증을 검토한 뒤 확인하거나 기존 결제와 연결합니다."
   }
 }
