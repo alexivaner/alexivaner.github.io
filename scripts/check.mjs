@@ -9,7 +9,7 @@ const ids=new Set(idList);
 assert.equal(ids.size,idList.length,'Duplicate document ID');
 for (const match of html.matchAll(/href="#([^"]+)"/g)) assert(ids.has(match[1]), `Missing anchor: ${match[1]}`);
 for (const match of html.matchAll(/(?:src|href)="(\/?(?:assets|styles|src|resume)[^"?#]*)"/g)) await stat(match[1].replace(/^\/assets\//, 'public/assets/').replace(/^\//, ''));
-for (const p of data.projects) await stat('public/' + p.image.replace(/^\//, ''));
+for (const p of data.projects.filter(project => project.image)) await stat('public/' + p.image.replace(/^\//, ''));
 assert.equal(data.patents.length, 2, 'Both supplied patents must be present');
 assert(data.publications.some(p => p.href.includes('10002823')), 'Elevator paper missing');
 assert(data.publications.some(p => p.href.includes('20308')), 'Smart-door paper missing');

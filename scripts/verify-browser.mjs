@@ -60,7 +60,7 @@ try {
   await page.click('.recognition-details > summary');
   assert.equal(await page.$$eval('.recognition-groups article', items => items.length), 4);
   assert(await page.$eval('.recognition-groups', el => el.textContent.includes('6th of 139 teams') && el.textContent.includes('Finalist')));
-  const summary = '.featured-project .project-story > summary';
+  const summary = '.readmory-project .project-story > summary';
   await page.click(summary);
   await page.waitForSelector('dialog[open]');
   assert.equal(await page.$eval('#project-dialog-title', el => el.textContent), 'Readmory');
@@ -72,8 +72,11 @@ try {
   await page.keyboard.press('Escape');
   await page.waitForFunction(() => !document.querySelector('dialog[open]'));
   assert(await page.$eval(summary, el => el === document.activeElement), 'Dialog did not restore focus');
-  await page.click('.aegis-project .project-story > summary');
-  await page.waitForFunction(() => document.querySelector('dialog').open && document.querySelector('#project-dialog-title').textContent === 'Aegis');
+  await page.focus('#ourfinance .finance-switch button:nth-child(2)');
+  await page.keyboard.press('Enter');
+  assert.match(await page.$eval('#ourfinance .finance-spending strong', el => el.textContent), /0\.00$/);
+  await page.click('#ourfinance .project-story > summary');
+  await page.waitForFunction(() => document.querySelector('dialog').open && document.querySelector('#project-dialog-title').textContent === 'OurFinance');
   assert.equal(await page.$eval('dialog', el => el.scrollTop), 0, 'Project did not open at the top');
   await page.click('[aria-label="Close project"]');
   await page.waitForFunction(() => !document.querySelector('dialog[open]'));
@@ -120,7 +123,7 @@ try {
   await noScript.goto(url, { waitUntil: 'networkidle0' });
   assert(await noScript.$eval('h1', el => el.getBoundingClientRect().height > 0));
   await noScript.click(summary);
-  assert(await noScript.$eval('.featured-project .project-story', el => el.open), 'Native detail fallback does not work');
+  assert(await noScript.$eval('.readmory-project .project-story', el => el.open), 'Native detail fallback does not work');
   await noScript.click('.mobile-menu summary');
   assert(await noScript.$eval('.mobile-menu', el => el.open), 'No-script navigation failed');
 
@@ -137,8 +140,8 @@ try {
   fallback.on('request', request => request.url().includes('/assets/hydrate-') ? request.abort() : request.continue());
   await fallback.goto(url, { waitUntil: 'domcontentloaded' });
   await fallback.click(summary);
-  await fallback.waitForFunction(() => document.querySelector('.featured-project .project-story').open);
-  assert(await fallback.$eval('.featured-project .story-grid', el => el.getBoundingClientRect().height > 0), 'Static project fallback is unavailable after hydration download failure');
+  await fallback.waitForFunction(() => document.querySelector('.readmory-project .project-story').open);
+  assert(await fallback.$eval('.readmory-project .story-grid', el => el.getBoundingClientRect().height > 0), 'Static project fallback is unavailable after hydration download failure');
   await fallback.close();
 
   await page.setViewport({ width: 1100, height: 900 });

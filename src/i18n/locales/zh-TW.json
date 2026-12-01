@@ -643,6 +643,21 @@
     "A system-readiness web experience that helps people understand software requirements before they begin.": "協助使用者在開始前了解軟體需求的系統就緒網頁體驗。",
     "My contribution spans full-stack application engineering and product integration as part of a development team.": "作為開發團隊一員，我的貢獻涵蓋全端應用程式工程與產品整合。",
     "Engineering work": "工程作品",
-    "Kita Taiwan, a real capture of the website.": "Kita Taiwan 網站的實際擷取畫面。"
+    "Kita Taiwan, a real capture of the website.": "Kita Taiwan 網站的實際擷取畫面。",
+    "Make every transaction add up.": "讓每筆交易都能對帳。",
+    "A personal finance workspace with a double-entry ledger, cash forecasts, and a Telegram assistant.": "整合複式記帳、現金流預測與 Telegram 助理的個人財務工作區。",
+    "The dashboard and Telegram assistant use the same ledger rules.": "儀表板與 Telegram 助理共用相同的記帳規則。",
+    "Transfers and card payments move balances without adding to spending.": "轉帳與信用卡繳款只移動餘額，不增加支出。",
+    "Interactive preview · Fictional data": "互動預覽 · 虛構資料",
+    "Card purchase": "信用卡消費",
+    "Card payment": "信用卡繳款",
+    "Spending added": "新增支出",
+    "Debit": "借方",
+    "Credit": "貸方",
+    "Groceries": "食品雜貨",
+    "Credit card": "信用卡",
+    "Checking": "活期帳戶",
+    "A purchase adds to spending and increases the card balance.": "刷卡消費會增加支出與信用卡應付餘額。",
+    "A card payment clears the balance without counting the purchase twice.": "繳款會清償卡片餘額，不會重複計算原本的消費。"
   }
 }

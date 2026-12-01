@@ -37,25 +37,19 @@
       "imageHeight": 850
     },
     {
-      "id": "aegis",
-      "name": "Aegis",
-      "status": "Independent prototype",
-      "headline": "A more personal way to explore Taiwan.",
-      "description": "A regional trip planner connecting a searchable places library, maps, and source-grounded AI suggestions.",
-      "image": "assets/images/aegis.webp",
-      "imageAlt": "Aegis Taiwan trip-planning prototype with a regional trip brief and places library.",
+      "id": "ourfinance",
+      "name": "OurFinance",
+      "status": "Independent product",
+      "headline": "Make every transaction add up.",
+      "description": "A personal finance workspace with a double-entry ledger, cash forecasts, and a Telegram assistant.",
       "story": [
         {
-          "title": "The idea",
-          "text": "Turn a trip brief into a useful starting point, with places a person can inspect on a map rather than an itinerary with no sources."
-        },
-        {
           "title": "What I built",
-          "text": "A searchable Taiwan places library, a regional planning flow, an OpenStreetMap view, and a bounded AI planning workflow."
+          "text": "The dashboard and Telegram assistant use the same ledger rules."
         },
         {
-          "title": "The boundary",
-          "text": "This is a local prototype. Retrieval is lexical, source records can age or overlap, and travel times, costs, and opening hours are estimates to verify."
+          "title": "The engineering",
+          "text": "Transfers and card payments move balances without adding to spending."
         }
       ]
     },

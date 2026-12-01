@@ -643,6 +643,21 @@
     "A system-readiness web experience that helps people understand software requirements before they begin.": "Pengalaman web untuk membantu pengguna memahami persyaratan perangkat lunak sebelum mulai.",
     "My contribution spans full-stack application engineering and product integration as part of a development team.": "Kontribusi saya mencakup rekayasa aplikasi full-stack dan integrasi produk sebagai bagian dari tim pengembangan.",
     "Engineering work": "Pekerjaan rekayasa",
-    "Kita Taiwan, a real capture of the website.": "Kita Taiwan, tangkapan asli situs web."
+    "Kita Taiwan, a real capture of the website.": "Kita Taiwan, tangkapan asli situs web.",
+    "Make every transaction add up.": "Pastikan setiap transaksi seimbang.",
+    "A personal finance workspace with a double-entry ledger, cash forecasts, and a Telegram assistant.": "Ruang kerja keuangan pribadi dengan pembukuan berpasangan, proyeksi kas, dan asisten Telegram.",
+    "The dashboard and Telegram assistant use the same ledger rules.": "Dasbor dan asisten Telegram memakai aturan pembukuan yang sama.",
+    "Transfers and card payments move balances without adding to spending.": "Transfer dan pembayaran kartu memindahkan saldo tanpa menambah pengeluaran.",
+    "Interactive preview · Fictional data": "Pratinjau interaktif · Data fiktif",
+    "Card purchase": "Pembelian dengan kartu",
+    "Card payment": "Pembayaran tagihan kartu",
+    "Spending added": "Tambahan pengeluaran",
+    "Debit": "Debit",
+    "Credit": "Kredit",
+    "Groceries": "Belanja bahan makanan",
+    "Credit card": "Kartu kredit",
+    "Checking": "Rekening giro",
+    "A purchase adds to spending and increases the card balance.": "Pembelian menambah pengeluaran dan saldo utang kartu.",
+    "A card payment clears the balance without counting the purchase twice.": "Pembayaran melunasi saldo kartu tanpa menghitung pembelian dua kali."
   }
 }

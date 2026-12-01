@@ -643,6 +643,21 @@
     "A system-readiness web experience that helps people understand software requirements before they begin.": "利用を始める前にソフトウェア要件を理解できる、システム準備状況のWeb体験です。",
     "My contribution spans full-stack application engineering and product integration as part of a development team.": "開発チームの一員として、フルスタックのアプリケーション開発と製品統合に貢献しています。",
     "Engineering work": "エンジニアリング実績",
-    "Kita Taiwan, a real capture of the website.": "Kita Taiwanの実際のウェブサイト画面。"
+    "Kita Taiwan, a real capture of the website.": "Kita Taiwanの実際のウェブサイト画面。",
+    "Make every transaction add up.": "すべての取引のつじつまを合わせる。",
+    "A personal finance workspace with a double-entry ledger, cash forecasts, and a Telegram assistant.": "複式簿記、資金繰り予測、Telegramアシスタントを備えた個人向け財務ツール。",
+    "The dashboard and Telegram assistant use the same ledger rules.": "ダッシュボードとTelegramアシスタントは同じ記帳ルールを使います。",
+    "Transfers and card payments move balances without adding to spending.": "振替とカード代金の支払いは残高を移し、支出を増やしません。",
+    "Interactive preview · Fictional data": "操作できるプレビュー · 架空データ",
+    "Card purchase": "カードでの購入",
+    "Card payment": "カード代金の支払い",
+    "Spending added": "追加された支出",
+    "Debit": "借方",
+    "Credit": "貸方",
+    "Groceries": "食料品",
+    "Credit card": "クレジットカード",
+    "Checking": "普通預金",
+    "A purchase adds to spending and increases the card balance.": "カードで購入すると、支出と未払い残高が増えます。",
+    "A card payment clears the balance without counting the purchase twice.": "カード代金を支払うと、購入を二重計上せずに未払い残高が解消されます。"
   }
 }

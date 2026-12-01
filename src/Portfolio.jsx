@@ -4,6 +4,7 @@ import data from '../content/portfolio.json';
 import WebsiteWork from './components/WebsiteWork.jsx';
 import HardwareWork from './components/HardwareWork.jsx';
 import Recognition from './components/Recognition.jsx';
+import FinancePreview from './components/FinancePreview.jsx';
 import ProjectStory from './components/ProjectStory.jsx';
 import ProjectThumbnail from './components/ProjectThumbnail.jsx';
 import GolfMotion from './components/GolfMotion.jsx';
@@ -54,11 +55,21 @@ function ProductCapture({ project, onOpen, onPreload, pending }) {
 
 function SelectedWork({ onOpen, onPreload, pending }) {
   const readmory = data.projects.find(project => project.id === 'readmory');
-  const otherProjects = data.projects.filter(project => project.id !== readmory.id);
+  const ourfinance = data.projects.find(project => project.id === 'ourfinance');
+  const otherProjects = data.projects.filter(project => project.id !== readmory.id && project.id !== ourfinance.id);
   const storyProps = project => ({ project, onOpen, onPreload, pending: pending === project.id, fallbackId: project.id });
   return <Localized><section className="work-section section" id="works" aria-labelledby="work-heading"><div className="container">
     <div className="section-intro"><h2 id="work-heading">Independent by design.</h2><p className="lead">Personal products, built around everyday interests.</p><nav className="work-destinations" aria-label="Browse selected work"><a href="#works">Products</a><a href="#websites">Websites</a><a href="#hardware">Hardware</a></nav></div>
-    <article className="featured-project" aria-labelledby="readmory-heading"><div className="project-copy"><h3 id="readmory-heading">Readmory</h3><p className="project-headline">{readmory.headline}</p><p>{readmory.description}</p><a className="text-link" href={readmory.href} {...external}>{readmory.link}</a></div><ProductCapture {...storyProps(readmory)} /><ProjectStory {...storyProps(readmory)} /></article>
+    <article className="featured-project finance-project" id="ourfinance" aria-labelledby="ourfinance-heading">
+      <div className="project-copy">
+        <h3 id="ourfinance-heading">{ourfinance.name}</h3>
+        <p className="project-headline">{ourfinance.headline}</p>
+        <p>{ourfinance.description}</p>
+      </div>
+      <FinancePreview />
+      <ProjectStory {...storyProps(ourfinance)} />
+    </article>
+    <article className="featured-project readmory-project" aria-labelledby="readmory-heading"><div className="project-copy"><h3 id="readmory-heading">Readmory</h3><p className="project-headline">{readmory.headline}</p><p>{readmory.description}</p><a className="text-link" href={readmory.href} {...external}>{readmory.link}</a></div><ProductCapture {...storyProps(readmory)} /><ProjectStory {...storyProps(readmory)} /></article>
     <div className="secondary-projects">{otherProjects.map(project => (
       <article key={project.id} id={project.id} className={`secondary-product ${project.id}-project`} aria-labelledby={`${project.id}-heading`}>
         <ProductCapture {...storyProps(project)} />
@@ -126,7 +137,7 @@ function PortfolioContent({ onHydrated }) {
     finally { setPending(null); }
   }
   async function openPrivate(trigger){const loaded=await import('./components/PrivateCaseViewer.jsx');privateTrigger.current=trigger;setPrivateViewer(()=>loaded.default);setPrivateOpen(true);}
-  return <Localized><><a className="skip-link" href="#main">Skip to content</a><SiteNavigation onOpenCase={(id, trigger) => openProject(findCase(id), trigger)} tools={<><LanguageSelector /><ThemeToggle /></>} /><main id="main"><Hero suspended={!!selected||privateOpen} /><EngineeringWork onOpenPrivate={openPrivate} onOpen={openProject} onPreload={preload} pending={pending} /><ResearchWork onOpen={openProject} onPreload={preload} pending={pending} /><SelectedWork onOpen={openProject} onPreload={preload} pending={pending} /><WebsiteWork onOpen={openProject} onPreload={preload} pending={pending} /><HardwareWork onOpen={openProject} onPreload={preload} pending={pending} /><Experience /><Publications onOpen={openProject} onPreload={preload} pending={pending} /><Patents onOpen={openProject} onPreload={preload} pending={pending} /><About /><SiteFooter /></main>{Viewer && selected && <div id="project-viewer"><Viewer key={selected.id} onOpenPrivate={openPrivate} project={selected} onOpenRelated={id => setSelected(findCase(id))} onClose={() => { setSelected(null); source.current?.focus({ preventScroll: true }); }} /></div>}{PrivateViewer&&privateOpen&&<PrivateViewer onClose={()=>{setPrivateOpen(false);privateTrigger.current?.focus({preventScroll:true});}}/>}</></Localized>;
+  return <Localized><><a className="skip-link" href="#main">Skip to content</a><SiteNavigation onOpenCase={(id, trigger) => openProject(findCase(id), trigger)} tools={<><LanguageSelector /><ThemeToggle /></>} /><main id="main"><Hero suspended={!!selected||privateOpen} /><SelectedWork onOpen={openProject} onPreload={preload} pending={pending} /><EngineeringWork onOpenPrivate={openPrivate} onOpen={openProject} onPreload={preload} pending={pending} /><ResearchWork onOpen={openProject} onPreload={preload} pending={pending} /><WebsiteWork onOpen={openProject} onPreload={preload} pending={pending} /><HardwareWork onOpen={openProject} onPreload={preload} pending={pending} /><Experience /><Publications onOpen={openProject} onPreload={preload} pending={pending} /><Patents onOpen={openProject} onPreload={preload} pending={pending} /><About /><SiteFooter /></main>{Viewer && selected && <div id="project-viewer"><Viewer key={selected.id} onOpenPrivate={openPrivate} project={selected} onOpenRelated={id => setSelected(findCase(id))} onClose={() => { setSelected(null); source.current?.focus({ preventScroll: true }); }} /></div>}{PrivateViewer&&privateOpen&&<PrivateViewer onClose={()=>{setPrivateOpen(false);privateTrigger.current?.focus({preventScroll:true});}}/>}</></Localized>;
 }
 
 export default function Portfolio(props) { return <LocaleProvider><PortfolioContent {...props} /></LocaleProvider>; }

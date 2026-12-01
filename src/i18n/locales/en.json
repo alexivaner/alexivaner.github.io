@@ -643,6 +643,21 @@
     "A system-readiness web experience that helps people understand software requirements before they begin.": "A system-readiness web experience that helps people understand software requirements before they begin.",
     "My contribution spans full-stack application engineering and product integration as part of a development team.": "My contribution spans full-stack application engineering and product integration as part of a development team.",
     "Engineering work": "Engineering work",
-    "Kita Taiwan, a real capture of the website.": "Kita Taiwan, a real capture of the website."
+    "Kita Taiwan, a real capture of the website.": "Kita Taiwan, a real capture of the website.",
+    "Make every transaction add up.": "Make every transaction add up.",
+    "A personal finance workspace with a double-entry ledger, cash forecasts, and a Telegram assistant.": "A personal finance workspace with a double-entry ledger, cash forecasts, and a Telegram assistant.",
+    "The dashboard and Telegram assistant use the same ledger rules.": "The dashboard and Telegram assistant use the same ledger rules.",
+    "Transfers and card payments move balances without adding to spending.": "Transfers and card payments move balances without adding to spending.",
+    "Interactive preview · Fictional data": "Interactive preview · Fictional data",
+    "Card purchase": "Card purchase",
+    "Card payment": "Card payment",
+    "Spending added": "Spending added",
+    "Debit": "Debit",
+    "Credit": "Credit",
+    "Groceries": "Groceries",
+    "Credit card": "Credit card",
+    "Checking": "Checking",
+    "A purchase adds to spending and increases the card balance.": "A purchase adds to spending and increases the card balance.",
+    "A card payment clears the balance without counting the purchase twice.": "A card payment clears the balance without counting the purchase twice."
   }
 }

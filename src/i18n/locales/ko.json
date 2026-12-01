@@ -643,6 +643,21 @@
     "A system-readiness web experience that helps people understand software requirements before they begin.": "시작하기 전에 소프트웨어 요구 사항을 이해하도록 돕는 시스템 준비 상태 웹 경험입니다.",
     "My contribution spans full-stack application engineering and product integration as part of a development team.": "개발팀의 일원으로 풀스택 애플리케이션 엔지니어링과 제품 통합에 기여합니다.",
     "Engineering work": "엔지니어링 작업",
-    "Kita Taiwan, a real capture of the website.": "Kita Taiwan 웹사이트의 실제 캡처 화면."
+    "Kita Taiwan, a real capture of the website.": "Kita Taiwan 웹사이트의 실제 캡처 화면.",
+    "Make every transaction add up.": "모든 거래의 합계를 맞춥니다.",
+    "A personal finance workspace with a double-entry ledger, cash forecasts, and a Telegram assistant.": "복식부기, 현금 흐름 예측, Telegram 도우미를 갖춘 개인 재무 도구입니다.",
+    "The dashboard and Telegram assistant use the same ledger rules.": "대시보드와 Telegram 도우미는 같은 원장 규칙을 사용합니다.",
+    "Transfers and card payments move balances without adding to spending.": "이체와 카드 대금 결제는 잔액을 옮기며 지출을 늘리지 않습니다.",
+    "Interactive preview · Fictional data": "인터랙티브 미리보기 · 가상 데이터",
+    "Card purchase": "카드 구매",
+    "Card payment": "카드 대금 결제",
+    "Spending added": "늘어난 지출",
+    "Debit": "차변",
+    "Credit": "대변",
+    "Groceries": "식료품",
+    "Credit card": "신용카드",
+    "Checking": "입출금 계좌",
+    "A purchase adds to spending and increases the card balance.": "카드 구매는 지출과 카드 미결제 잔액을 늘립니다.",
+    "A card payment clears the balance without counting the purchase twice.": "카드 대금을 갚으면 구매가 중복 집계되지 않고 잔액이 정리됩니다."
   }
 }
